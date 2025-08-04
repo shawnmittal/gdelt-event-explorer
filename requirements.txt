@@ -1,0 +1,11 @@
+streamlit
+google-cloud-bigquery
+google-generativeai
+requests
+beautifulsoup4
+aiohttp
+folium
+streamlit-folium
+pandas
+python-dotenv
+lxml
