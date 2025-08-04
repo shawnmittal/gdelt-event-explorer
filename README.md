@@ -38,7 +38,6 @@ cp .env.example .env
 Edit `.env` and add your credentials:
 ```
 GOOGLE_API_KEY=your_gemini_api_key_here
-GOOGLE_CLOUD_PROJECT=your_gcp_project_id_here
 ```
 
 4. Set up Google Cloud authentication (if not already done):
@@ -57,7 +56,9 @@ streamlit run app.py
 
 3. Click "Fetch Latest Events" in the sidebar to load data
 
-4. Explore events on the interactive map or chat with the AI about the events
+4. Click "Get Summaries" in the sidebar to start creating summaries
+
+5. Explore events on the interactive map or chat with the AI about the events
 
 ## Features in Detail
 
@@ -68,7 +69,7 @@ streamlit run app.py
 
 ### Chat Interface
 - Ask questions about trends, specific events, or actors
-- AI has context of all 500 event summaries
+- AI has context of user specified number of events, starting with most recent
 - Provides source URLs when citing specific events
 
 ### Data Storage
